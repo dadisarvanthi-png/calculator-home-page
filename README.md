@@ -1,4 +1,4 @@
-# 🧮 Calculator Web Application
+# 🧮 Calculator Home page
 
 A simple, responsive, and modern calculator built using HTML and CSS. This project provides a clean user interface for performing basic arithmetic calculations and demonstrates fundamental front-end development skills.
 
@@ -77,8 +77,7 @@ Add your deployed website link here.
 
 Example:
 
-```
-https://your-calculator.netlify.app
+```(https://calculator-home-page-ucef-8oyfpm033-html9.vercel.app)
 ```
 
 ---
